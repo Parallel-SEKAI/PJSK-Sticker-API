@@ -214,14 +214,7 @@ def generate(
     # 6. 确定字体路径（如果未提供）
     final_font_path = font_path
     if final_font_path is None:
-        fonts = [
-            "assets/fonts/ShangShouFangTangTi.ttf",
-            "assets/fonts/YurukaStd.ttf",
-        ]
-        if re.search(KANA_PATTERN, text):
-            final_font_path = fonts[1]
-        else:
-            final_font_path = fonts[0]
+        final_font_path = "assets/fonts/MaokenAssortedSans.ttf"
 
     # 7. 确定输出路径（如果未提供）
     final_output_path = output_path
