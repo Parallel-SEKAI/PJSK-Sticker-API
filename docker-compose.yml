@@ -1,0 +1,8 @@
+services:
+  pjsk-sticker-api:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      ASSETS_DIR: /app/assets
+      PORT: "8080"

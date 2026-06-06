@@ -19,7 +19,7 @@ func main() {
 
 	store, err := assets.Load(assetDir)
 	if err != nil {
-		log.Fatalf("failed to load assets: %v", err)
+		log.Fatalf("failed to load assets from %q: %v; set ASSETS_DIR to the directory containing characters.json", assetDir, err)
 	}
 
 	generator := sticker.NewGenerator(store)

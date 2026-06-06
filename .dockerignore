@@ -1,0 +1,30 @@
+.git
+.narrafork
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build outputs
+bin/
+dist/
+build/
+pjsk-sticker-api
+
+# Docker/local compose overrides
+Dockerfile.*
+docker-compose.override.yml
